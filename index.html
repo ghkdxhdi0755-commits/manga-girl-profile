@@ -42,11 +42,19 @@ body {
 h1 {
   font-size: 42px;
   color: #865d91;
+  margin-top: 0;
 }
 
 .hero p {
   font-size: 18px;
   line-height: 1.8;
+}
+
+.streamer-type {
+  color: #a879c9;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 8px 0 14px;
 }
 
 .character {
@@ -63,14 +71,14 @@ h1 {
 .character img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   object-position: center;
   border-radius: 50%;
 }
 
 .social-buttons {
   display: flex;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 12px;
   margin-top: 20px;
   flex-wrap: wrap;
@@ -90,6 +98,23 @@ h1 {
 
 .social-buttons a:hover {
   transform: translateY(-3px);
+}
+
+.contact {
+  margin-top: 18px;
+  font-size: 14px !important;
+  color: #777;
+}
+
+.contact a {
+  color: #a879c9;
+  text-decoration: none;
+  font-weight: bold;
+  overflow-wrap: anywhere;
+}
+
+.contact a:hover {
+  text-decoration: underline;
 }
 
 h2 {
@@ -174,6 +199,10 @@ footer {
     font-size: 32px;
   }
 
+  .social-buttons {
+    justify-content: center;
+  }
+
   .rule-grid {
     grid-template-columns: 1fr;
   }
@@ -190,49 +219,46 @@ footer {
 
 <main class="page">
 
+  <!-- 프로필 소개 -->
   <section class="hero">
+
     <div>
-     <h1>🌸 만화소녀 🌸</h1>
+      <h1>🌸 만화소녀 🌸</h1>
 
-<p class="streamer-type">종합 게임 스트리머</p>
+      <p class="streamer-type">종합 게임 스트리머</p>
 
-<p>
-  요괴 세계에서 내려온<br>
-  장난꾸러기 토끼 요괴랍니다!
-</p>
-      
+      <p>
+        요괴 세계에서 내려온<br>
+        장난꾸러기 토끼 요괴랍니다!
+      </p>
 
-<h1>🌸 만화소녀 🌸</h1>
+      <div class="social-buttons">
+        <a href="https://chzzk.naver.com/4b75d15b4cf65cbbf3421d06135b2e1f"
+           target="_blank" rel="noopener noreferrer">
+          💜 치지직
+        </a>
 
-<p class="streamer-type">종합 게임 스트리머</p>
+        <a href="https://www.youtube.com/@ghkdxhdi07555"
+           target="_blank" rel="noopener noreferrer">
+          ▶ YouTube
+        </a>
+      </div>
 
-<p>
-  요괴 세계에서 내려온<br>
-  장난꾸러기 토끼 요괴랍니다!
-</p>
-
-<div class="social-buttons">
-  <a href="https://chzzk.naver.com/4b75d15b4cf65cbbf3421d06135b2e1f"
-     target="_blank" rel="noopener noreferrer">
-    💜 치지직
-  </a>
-  <a href="https://www.youtube.com/@ghkdxhdi07555"
-     target="_blank" rel="noopener noreferrer">
-    ▶ YouTube
-  </a>
-</div>
-
-<p class="contact">
-  • 합방 및 비즈니스 문의 :
-  <a href="mailto:nankong004@gmail.com">nankong004@gmail.com</a>
-</p>
-
+      <p class="contact">
+        • 합방 및 비즈니스 문의 :
+        <a href="mailto:nankong004@gmail.com">
+          nankong004@gmail.com
+        </a>
+      </p>
+    </div>
 
     <div class="character">
       <img src="IMG_1540.png" alt="만화소녀 캐릭터">
     </div>
+
   </section>
 
+  <!-- 방송 규칙 -->
   <section class="rule-grid">
 
     <div class="card">
@@ -261,10 +287,12 @@ footer {
 
   </section>
 
+  <!-- 방송 일정 -->
   <section class="schedule">
     <h2>🎀 방송 안내</h2>
 
     <div class="schedule-list">
+
       <div class="schedule-item">
         <span class="day">월~목</span>
         <span>오후 4시 ~ 오후 10시 30분</span>
@@ -284,8 +312,8 @@ footer {
         <span class="day">일요일</span>
         <span>오후 1시 ~ 오후 10시 30분</span>
       </div>
-    </div>
 
+    </div>
   </section>
 
 </main>
