@@ -30,7 +30,7 @@ body {
 
 .hero {
   min-height: 300px;
-  padding: 45px;
+  padding: 35px;
   border-radius: 15px;
   background: linear-gradient(135deg,#f8c9df,#d9c9f5);
   display: flex;
@@ -47,6 +47,25 @@ h1 {
 .hero p {
   font-size: 18px;
   line-height: 1.8;
+}
+
+.character {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: #fff5fa;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.character img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50%;
 }
 
 .social-buttons {
@@ -66,28 +85,11 @@ h1 {
   text-decoration: none;
   font-weight: bold;
   box-shadow: 0 4px 10px rgba(100, 70, 120, 0.15);
-}
-.social-buttons a:hover {
-  transform: translateY(-3px);
-}
-.social-buttons a:hover {
-  transform: translateY(-3px);
-}
-  width: 180px;
-  height: 180px;
-  border-radius: 50%;
-  background: #fff5fa;
-  display: grid;
-  place-items: center;
-  overflow: hidden;
-  flex-shrink: 0;
+  transition: transform 0.2s;
 }
 
-.character img {
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-  border-radius: 50%;
+.social-buttons a:hover {
+  transform: translateY(-3px);
 }
 
 h2 {
@@ -190,27 +192,28 @@ footer {
 
   <section class="hero">
     <div>
-      <<h1>🌸 만화소녀 🌸</h1>
-<h1>🌸 만화소녀 🌸</h1>
-<p>
-  요괴 세계에서 내려온<br>
-  장난꾸러기 토끼 요괴랍니다!
-</p>
+      <h1>🌸 만화소녀 🌸</h1>
+      <p>
+        요괴 세계에서 내려온<br>
+        장난꾸러기 토끼 요괴랍니다!
+      </p>
 
-<div class="social-buttons">
-  <a href="https://www.youtube.com/@ghkdxhdi07555"
-     target="_blank" rel="noopener noreferrer">
-    ▶ YouTube
-  </a>
+      <div class="social-buttons">
+        <a href="https://www.youtube.com/@ghkdxhdi07555"
+           target="_blank" rel="noopener noreferrer">
+          ▶ YouTube
+        </a>
 
-  <a href="https://chzzk.naver.com/4b75d15b4cf65cbbf3421d06135b2e1f"
-     target="_blank" rel="noopener noreferrer">
-    💜 치지직
-  </a>
-</div>
-</div>
-  <img src="IMG_1540.png" alt="만화소녀 캐릭터">
-</div>
+        <a href="https://chzzk.naver.com/4b75d15b4cf65cbbf3421d06135b2e1f"
+           target="_blank" rel="noopener noreferrer">
+          💜 치지직
+        </a>
+      </div>
+    </div>
+
+    <div class="character">
+      <img src="IMG_1540.png" alt="만화소녀 캐릭터">
+    </div>
   </section>
 
   <section class="rule-grid">
@@ -268,16 +271,8 @@ footer {
 
     <p>플랫폼 : 유튜브 · 치지직</p>
     <p>시청자 참여 : 방송 공지 확인</p>
-    <p>편하게 놀러 와 주세요! ♡</p>
   </section>
 
-  <footer>
-    <h2>🌸 만화소녀의 공간 🌸</h2>
-    <p>방송을 찾아와 주셔서 감사합니다 ♡</p>
-    <p>© Manga Girl</p>
-  </footer>
-
 </main>
-
 </body>
 </html>
