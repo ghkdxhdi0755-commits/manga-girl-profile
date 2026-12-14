@@ -1,1 +1,241 @@
 
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>만화소녀의 방송 프로필</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 30px 15px;
+  background: #242443;
+  font-family: sans-serif;
+  color: #51445b;
+}
+
+.page {
+  max-width: 950px;
+  margin: auto;
+  padding: 18px;
+  background: #fff9ef;
+  border: 5px solid #f4b9d3;
+  border-radius: 22px;
+}
+
+.hero {
+  min-height: 300px;
+  padding: 45px;
+  border-radius: 15px;
+  background: linear-gradient(135deg,#f8c9df,#d9c9f5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+h1 {
+  font-size: 42px;
+  color: #865d91;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.character {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  background: #fff5fa;
+  display: grid;
+  place-items: center;
+  font-size: 90px;
+  flex-shrink: 0;
+}
+
+h2 {
+  color: #a76e9d;
+  margin-top: 0;
+}
+
+.rule-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.card {
+  padding: 22px;
+  background: #fff0f6;
+  border: 2px solid #f3c5dc;
+  border-radius: 15px;
+}
+
+.rule-list {
+  padding-left: 23px;
+  margin-bottom: 0;
+}
+
+.rule-list li {
+  padding-left: 4px;
+  margin-bottom: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.rule-list li:last-child {
+  margin-bottom: 0;
+}
+
+.schedule {
+  margin-top: 20px;
+  padding: 25px;
+  background: #f1e8fa;
+  border: 2px solid #dfc9ef;
+  border-radius: 15px;
+}
+
+.schedule-list {
+  display: grid;
+  gap: 12px;
+}
+
+.schedule-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 15px;
+  background: #fffaff;
+  border-radius: 10px;
+}
+
+.day {
+  font-weight: bold;
+  color: #9469a6;
+  min-width: 65px;
+}
+
+footer {
+  margin-top: 25px;
+  padding: 20px;
+  text-align: center;
+  background: #f1e8fa;
+  border-radius: 15px;
+}
+
+@media(max-width:650px) {
+  .hero {
+    padding: 25px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 32px;
+  }
+
+  .rule-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .schedule-item {
+    flex-direction: column;
+    gap: 5px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<main class="page">
+
+  <section class="hero">
+    <div>
+      <h1>🌸 만화소녀 🌸</h1>
+      <p>
+        요괴 세계에서 내려온<br>
+        장난꾸러기 토끼 요괴랍니다!
+      </p>
+      <p>🎮 YouTube · 치지직</p>
+    </div>
+
+    <div class="character">🐰</div>
+  </section>
+
+  <section class="rule-grid">
+
+    <div class="card">
+      <h2>🌷 방송 규칙 01</h2>
+      <ol class="rule-list">
+        <li>시청자와 스트리머 간 닉네임 언급 및 친목 관여 금지</li>
+        <li>타 스트리머 언급, 스트리머 티 내기 및 타 스트리머 홍보 금지</li>
+        <li>개인정보 유출, 추측, 유언비어 유포 금지</li>
+        <li>채팅 분위기를 흐리는 발언 금지</li>
+        <li>방송을 떠날 경우 조용히 나가주세요.</li>
+        <li>반말, 욕설, 패드립, 성적 발언, 정치, 종교, 인종차별 및 혐오 발언 금지</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>💜 방송 규칙 02</h2>
+      <ol class="rule-list" start="7">
+        <li>선 넘는 장난, 어그로, 도배, 과한 TMI 금지</li>
+        <li>개인적인 감정이나 불쾌한 일을 채팅으로 표출하지 말아주세요.</li>
+        <li>같은 말 반복(앵무새 채팅) 금지</li>
+        <li>스트리머에게 과도한 요구 금지</li>
+        <li>스트리머 성별 관련 발언 금지</li>
+        <li>방송 진행을 방해하는 채팅 금지</li>
+      </ol>
+    </div>
+
+  </section>
+
+  <section class="schedule">
+    <h2>🎀 방송 안내</h2>
+
+    <div class="schedule-list">
+      <div class="schedule-item">
+        <span class="day">월~목</span>
+        <span>오후 4시 ~ 오후 10시 30분</span>
+      </div>
+
+      <div class="schedule-item">
+        <span class="day">금요일</span>
+        <span>오후 4시 ~ 오전 12시</span>
+      </div>
+
+      <div class="schedule-item">
+        <span class="day">토요일</span>
+        <span>오후 1시 ~ 오전 3시</span>
+      </div>
+
+      <div class="schedule-item">
+        <span class="day">일요일</span>
+        <span>오후 1시 ~ 오후 10시 30분</span>
+      </div>
+    </div>
+
+    <p>플랫폼 : 유튜브 · 치지직</p>
+    <p>시청자 참여 : 방송 공지 확인</p>
+    <p>편하게 놀러 와 주세요! ♡</p>
+  </section>
+
+  <footer>
+    <h2>🌸 만화소녀의 공간 🌸</h2>
+    <p>방송을 찾아와 주셔서 감사합니다 ♡</p>
+    <p>© Manga Girl</p>
+  </footer>
+
+</main>
+
+</body>
+</html>
